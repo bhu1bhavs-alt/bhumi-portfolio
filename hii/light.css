@@ -1,0 +1,168 @@
+body {
+  background:
+    radial-gradient(ellipse at 9% 70%, #650018aa, transparent 45%),
+    radial-gradient(ellipse at 78% 28%, #3d001957, transparent 48%), #040306;
+  background-attachment: fixed;
+}
+.glass.ready {
+  perspective: 1300px;
+  background: none;
+  overflow: visible;
+}
+.glass.ready i {
+  display: none;
+}
+.glass canvas {
+  position: absolute;
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+#trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 95;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+.status {
+  color: #bfffd7;
+  text-shadow: 0 0 14px #27ff71a8;
+}
+.status i {
+  box-shadow:
+    0 0 8px #77ffae,
+    0 0 20px 3px #25ff6b;
+}
+.actions .primary,
+.contactNav,
+#message button {
+  box-shadow:
+    0 0 16px #ff002f70,
+    0 0 40px #ff00354f,
+    inset 0 1px 1px #ffcccf7a;
+}
+.actions .primary {
+  background: linear-gradient(115deg, #3a3038, #0d0d0f 26%, #15070e);
+  border: 1px solid #ffd7dd99;
+}
+.actions a:hover,
+.contactNav:hover {
+  box-shadow:
+    0 0 18px #ff003599,
+    0 0 60px #ff002e7a;
+}
+.idcard {
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  box-shadow:
+    0 14px 48px #000c,
+    0 0 50px #ef002f46,
+    inset 0 0 12px #fff2;
+}
+.idcard img {
+  pointer-events: none;
+}
+.idcard:active {
+  cursor: grabbing;
+}
+#scene {
+  mix-blend-mode: screen;
+}
+.facts,
+.skill-list > div,
+.logos > div,
+.projects button,
+details,
+#message,
+.idcard {
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s;
+}
+.facts {
+  background:
+    radial-gradient(ellipse at 46% 108%, #ff002e50, transparent 68%), #25071264;
+  box-shadow: inset 0 0 60px #ff003322;
+}
+.skill-list > div:hover,
+.logos > div:hover,
+.projects button:hover,
+details:hover,
+#message:focus-within,
+.idcard:hover {
+  border-color: #ff617aab;
+  box-shadow:
+    0 0 34px #ff003541,
+    inset 0 0 30px #ff00352e;
+}
+h2 {
+  text-shadow: 0 0 28px #ff224947;
+}
+h2 em,
+.eyebrow,
+.brand span {
+  text-shadow: 0 0 12px #ff002eb3;
+}
+#about .split > div:first-child {
+  padding: clamp(20px, 3vw, 48px);
+  border: 1px solid #ff667537;
+  border-radius: 19px;
+  background: linear-gradient(135deg, #1308109c, #50001a70);
+  box-shadow: inset 0 0 50px #ff003015;
+}
+.resume {
+  flex-wrap: wrap;
+}
+@media (min-width: 1101px) {
+  header {
+    width: 81%;
+    left: 9.5%;
+    height: 7.1vh;
+    min-height: 52px;
+    top: 1.8vh;
+    border-radius: 14px;
+    background: #130c11cf;
+  }
+  nav {
+    font-size: 0.85vw;
+    gap: 2vw;
+  }
+  .brand {
+    font-size: 1.65vw;
+  }
+  .glass {
+    inset: 11.8% 5% 3%;
+  }
+  .intro {
+    width: 40vw;
+  }
+  h1 {
+    font-size: 9.6vw;
+  }
+  .role {
+    font-size: 1.53vw;
+  }
+  .lede {
+    width: 92%;
+  }
+}
+/* Keep bright particle centers out of the portrait at rest. */
+#scene.portrait-view {
+  mask-image: radial-gradient(
+    ellipse 20vh 29vh at 70.5% 38%,
+    transparent 76%,
+    black 115%
+  );
+}
+@media (max-width: 760px) {
+  #scene.portrait-view {
+    mask-image: radial-gradient(
+      ellipse 29vw 41vw at 50% 27%,
+      transparent 76%,
+      black 112%
+    );
+  }
+}

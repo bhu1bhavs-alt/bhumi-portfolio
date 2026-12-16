@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#141413" />
+    <title>Bhumi Bhavsar — AI & Data Science Portfolio</title>
+    <meta
+      name="description"
+      content="Explore Bhumi Bhavsar’s AI, robotics, and web projects, campus work, and digital studio in Pune."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <script type="module" src="scene.js"></script>
+    <link rel="stylesheet" href="motion.css" />
+    <script defer src="motion.js"></script>
+    <script defer src="light.js"></script>
+    <script defer src="panels.js"></script>
+    <link rel="stylesheet" href="light.css">
+  </head>
+  <body>
+    <div class="curtain" aria-hidden="true" hidden>
+      <b>Developer portfolio &nbsp; / &nbsp; Bhumi Bhavsar</b>
+      <p class="loader-quote">“Every build starts with <em>what if?</em>”</p>
+      <span class="count">00</span>
+    </div>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <header>
+      <a class="brand" href="#home"><span>B</span>HUMI.</a>
+      <nav id="links">
+        <a href="#work">Projects</a><a href="#about">About</a
+        ><a href="#services">Bhumi Digital</a><a href="#skills">Skills</a
+        ><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="contactNav" href="#contact">Let’s talk</a
+      ><button id="menu" aria-controls="links" aria-expanded="false">
+        Menu
+      </button>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div class="stage">
+          <div
+            class="glass"
+            role="img"
+            aria-label="Bhumi Bhavsar in a navy blazer"
+          >
+            <i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i
+            ><i><b></b></i><i class="clear"><b></b></i>
+          </div>
+          <div class="intro">
+            <a class="status" href="#contact"
+              ><i></i>Open to Internships &amp; Job Opportunities</a
+            >
+            <div class="eyebrow">
+              AI &amp; DATA SCIENCE &nbsp;•&nbsp; MMIT PUNE
+            </div>
+            <h1>Bhumi</h1>
+            <p class="role">Web Developer <span>/</span> AI Builder</p>
+            <p class="lede">
+              I build voice assistants, robots and tools to understand energy
+              use.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#work">Explore my work</a
+              ><a href="media/Bhumi-Bhavsar-Resume.pdf" download>Résumé ↓</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="facts">
+        <a href="#work"><b>06</b> Featured projects</a
+        ><a href="#recognition"><b>10</b> Credentials</a
+        ><a href="#about"><b>2028</b> Graduation year</a>
+      </div>
+      <section id="work">
+        <div class="gallery">
+          <h2>Projects<em>.</em></h2>
+          <div class="projects">
+            <article>
+              <button>
+                <img src="media/art0.svg" alt="" /><span>Milo AI</span>
+              </button>
+              <div class="info">
+                <small>Conversational AI</small>
+                <h3>Milo AI</h3>
+                <p>
+                  I built a hands-free assistant that understands Hindi,
+                  Marathi, Gujarati and English. Whisper transcribes speech, and
+                  a custom parser routes commands such as playing a video or
+                  checking the weather. The avatar moves its lips in sync with
+                  Azure speech.
+                </p>
+                <p class="built">
+                  Python • React • Vite • FastAPI • Groq • Whisper • Azure
+                  Speech • Live2D
+                </p>
+                <a href="https://milo-v2-75pt.onrender.com">Open Milo AI</a>
+              </div>
+            </article>
+
+            <article>
+              <button>
+                <img src="media/art1.svg" alt="" /><span>EcoCore AI</span>
+              </button>
+              <div class="info">
+                <small>Industrial analytics</small>
+                <h3>EcoCore AI</h3>
+                <p>
+                  I built a Streamlit dashboard to explore industrial energy
+                  consumption, predict emissions and recommend efficiency
+                  improvements for manufacturers.
+                </p>
+                <p class="built">
+                  Python • Pandas • NumPy • Scikit-learn • Streamlit
+                </p>
+                <a href="https://ecocore-new-vjug.vercel.app"
+                  >Open EcoCore AI</a
+                >
+              </div>
+            </article>
+
+            <article>
+              <button>
+                <img src="media/09-198833.webp" alt="" /><span
+                  >Smart Lost &amp; Found</span
+                >
+              </button>
+              <div class="info">
+                <small>Embedded systems</small>
+                <h3>Smart Lost &amp; Found</h3>
+                <p>
+                  I designed a four-wheel rover to help locate lost objects. It
+                  combines an ESP32 camera and ultrasonic sensor with a phone
+                  dashboard. I’m exploring wireless communication with the
+                  cloud.
+                </p>
+                <p class="built">
+                  ESP32 • ESP32-CAM • Arduino • IoT • Ultrasonic sensor
+                </p>
+                <a href="media/09-198833.webp">View prototype</a>
+              </div>
+            </article>
+
+            <article>
+              <button>
+                <img src="media/art3.svg" alt="" /><span
+                  >Linga Global School</span
+                >
+              </button>
+              <div class="info">
+                <small>Bhumi Digital</small>
+                <h3>Linga Global School</h3>
+                <p>
+                  Through Bhumi Digital, I built a responsive website for a
+                  school. Families can explore admissions, transport and campus
+                  facilities, then browse photos by activity.
+                </p>
+                <p class="built">
+                  React • Vite • JavaScript • Tailwind CSS • Framer Motion •
+                  Supabase
+                </p>
+                <a href="#contact">Ask about this project</a>
+              </div>
+            </article>
+
+            <article>
+              <button>
+                <img src="media/art4.svg" alt="" /><span>Grid07 AI</span>
+              </button>
+              <div class="info">
+                <small>Python assignment</small>
+                <h3>Grid07 AI</h3>
+                <p>
+                  A Python assignment from my AI coursework. The repository
+                  includes a dependency list and an example environment
+                  configuration.
+                </p>
+                <p class="built">Python • GitHub</p>
+                <a href="https://github.com/bhumibhavsar1830-cloud/"
+                  >My GitHub profile</a
+                >
+              </div>
+            </article>
+
+            <article>
+              <button>
+                <img src="media/art5.svg" alt="" /><span>Hisab</span>
+              </button>
+              <div class="info">
+                <small>Personal finance concept</small>
+                <h3>Hisab</h3>
+                <p>
+                  A personal finance concept for tracking expenses and comparing
+                  payments with income.
+                </p>
+                <p class="built">Concept stage</p>
+                <a href="#contact">Ask about this project</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <dialog aria-labelledby="projectTitle">
+        <button class="close" aria-label="Close">×</button>
+        <div></div>
+      </dialog>
+
+      <section id="about">
+        <div class="split">
+          <div>
+            <h2>About<br />Bhumi<em>.</em></h2>
+            <p>
+              I’m Bhumi Anupam Bhavsar, a third-year Artificial Intelligence
+              &amp; Data Science student at MMIT, Pune, affiliated with
+              Savitribai Phule Pune University. I expect to graduate in 2028.
+            </p>
+            <p>
+              I enjoy the part of a project where code meets the physical world,
+              whether that means getting a robot’s camera feed onto a dashboard
+              or turning speech into a command.
+            </p>
+            <div class="tags">
+              B.E. AI &amp; Data Science &nbsp; / &nbsp; CGPA 8.95
+            </div>
+            <div class="resume">
+              <a
+                href="media/Bhumi-Bhavsar-Resume.pdf"
+                target="_blank"
+                rel="noopener"
+                >View résumé ↗</a
+              ><a href="media/Bhumi-Bhavsar-Resume.pdf" download
+                >Download PDF ↓</a
+              >
+            </div>
+          </div>
+          <div class="idcard">
+            <img src="media/hero-studio.webp" alt="Bhumi Bhavsar" /><strong
+              >BHUMI BHAVSAR</strong
+            ><span>AI &amp; Data Science · MMIT Pune</span>
+          </div>
+        </div>
+      </section>
+      <section id="services">
+        <div class="heading">
+          <small>Studio services</small>
+          <h2>Bhumi Digital<em>.</em></h2>
+          <div class="studio split">
+            <img
+              src="media/07-198862.webp"
+              loading="lazy"
+              alt="Bhumi Digital logo"
+            />
+            <div>
+              <p>
+                I founded Bhumi Digital to create websites, apps and interfaces
+                for businesses. My work includes the Linga Global School
+                project.
+              </p>
+              <a href="media/01-135060.webp">View studio profile</a>
+            </div>
+          </div>
+        </div>
+        <details open>
+          <summary>Website development</summary>
+          <p>
+            Business websites, school websites and e-commerce experiences
+            through Bhumi Digital.
+          </p>
+        </details>
+        <details>
+          <summary>Interface design</summary>
+          <p>Layouts and interaction design for mobile and web applications.</p>
+        </details>
+        <details>
+          <summary>Application development</summary>
+          <p>
+            Web and mobile applications built around the tasks people need to
+            complete.
+          </p>
+        </details>
+      </section>
+      <section id="skills">
+        <small>What I work with</small>
+        <h2>Technical skills<em>.</em></h2>
+        <div class="skill-list">
+          <div>
+            <h3>Programming</h3>
+            <p>Python, Core Java, Advanced Java, C, C++, JavaScript</p>
+          </div>
+          <div>
+            <h3>Full-stack development</h3>
+            <p>React, Vite, FastAPI, Flask, Tailwind CSS, Framer Motion</p>
+          </div>
+          <div>
+            <h3>Machine learning &amp; data analysis</h3>
+            <p>Predictive modelling, Pandas, NumPy, Scikit-learn</p>
+          </div>
+          <div>
+            <h3>NLP &amp; speech</h3>
+            <p>
+              Groq LLM API, OpenAI Whisper, Azure Cognitive Services (Speech),
+              Live2D
+            </p>
+          </div>
+          <div>
+            <h3>Databases</h3>
+            <p>SQL, MySQL, Supabase</p>
+          </div>
+          <div>
+            <h3>IoT &amp; robotics</h3>
+            <p>ESP32, ESP32-CAM, Arduino, sensors and embedded hardware</p>
+          </div>
+          <div>
+            <h3>Development tools</h3>
+            <p>GitHub, Google Colab, Streamlit, VS Code</p>
+          </div>
+        </div>
+      </section>
+      <section id="stack">
+        <h2>My tech stack<em>.</em></h2>
+        <div class="logos">
+          <div><img src="vendor/icons/python.svg" alt="" />Python</div>
+          <div><img src="vendor/icons/java.svg" alt="" />Java</div>
+          <div><img src="vendor/icons/c.svg" alt="" />C</div>
+          <div><img src="vendor/icons/cplusplus.svg" alt="" />C++</div>
+          <div><img src="vendor/icons/javascript.svg" alt="" />JavaScript</div>
+          <div><img src="vendor/icons/react.svg" alt="" />React</div>
+          <div><img src="vendor/icons/vitejs.svg" alt="" />Vite</div>
+          <div><img src="vendor/icons/tailwindcss.svg" alt="" />Tailwind</div>
+          <div><img src="vendor/icons/fastapi.svg" alt="" />FastAPI</div>
+          <div><img src="vendor/icons/flask.svg" alt="" />Flask</div>
+          <div><img src="vendor/icons/mysql.svg" alt="" />MySQL</div>
+          <div><img src="vendor/icons/supabase.svg" alt="" />Supabase</div>
+          <div><img src="vendor/icons/pandas.svg" alt="" />Pandas</div>
+          <div><img src="vendor/icons/numpy.svg" alt="" />NumPy</div>
+          <div>
+            <img src="vendor/icons/scikitlearn.svg" alt="" />Scikit-learn
+          </div>
+          <div><img src="vendor/icons/streamlit.svg" alt="" />Streamlit</div>
+          <div><img src="vendor/icons/azure.svg" alt="" />Azure</div>
+          <div><img src="vendor/icons/arduino.svg" alt="" />Arduino</div>
+          <div><img src="vendor/icons/github.svg" alt="" />GitHub</div>
+          <div><img src="vendor/icons/vscode.svg" alt="" />VS Code</div>
+        </div>
+      </section>
+      <section id="studio">
+        <div class="filmwrap">
+          <video
+            controls
+            playsinline
+            preload="none"
+            poster="media/film.jpg"
+            aria-label="Bhumi’s portfolio video"
+            src="media/portfolio-film.mp4"
+          ></video>
+        </div>
+      </section>
+
+      <section id="community">
+        <div class="heading">
+          <h2>Campus <em>life.</em></h2>
+        </div>
+        <div class="campus">
+          <img
+            loading="lazy"
+            src="media/02-194421.webp"
+            alt="Team Gemini jacket in golden backlight"
+          />
+          <div>
+            <small>MMIT Pune · 2026</small>
+            <h3>Google Student Ambassador</h3>
+            <p>
+              I received the Semester 1 Certificate of Recognition for my
+              performance and contribution to the Google Student Ambassador
+              Program.
+            </p>
+            <a href="media/recognition.webp">View recognition</a>
+            <div class="strip">
+              <a href="media/05-198869.webp"
+                ><img
+                  loading="lazy"
+                  src="media/05-198869.webp"
+                  alt="Bhumi wearing her ambassador jacket" /></a
+              ><a href="media/03-119653.webp"
+                ><img
+                  loading="lazy"
+                  src="media/03-119653.webp"
+                  alt="Ambassador kit" /></a
+              ><a href="media/04-119560.webp"
+                ><img
+                  loading="lazy"
+                  src="media/04-119560.webp"
+                  alt="Bhumi with the ambassador cap and kit"
+              /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="recognition">
+        <div class="heading">
+          <h2>Recognition <em>&amp; credentials.</em></h2>
+        </div>
+        <div class="creds">
+          <article>
+            <a class="cred" href="media/recognition.webp"
+              ><img loading="lazy" src="media/recognition.webp" alt="" /><span
+                ><strong>Google Student Ambassador</strong
+                ><small>Semester 1 recognition · 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/02-198867.webp"
+              ><img loading="lazy" src="media/02-198867.webp" alt="" /><span
+                ><strong>AI–ML Virtual Internship</strong
+                ><small>EduSkills · January–March 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/ibm.pdf"
+              ><img loading="lazy" src="media/ibm.jpg" alt="" /><span
+                ><strong>Getting Started with Artificial Intelligence</strong
+                ><small>IBM SkillsBuild · July 2025</small></span
+              ></a
+            ><a
+              class="verify"
+              href="https://www.credly.com/badges/e28af985-b606-46c7-aeef-03a7172260a1"
+              >Verify on Credly</a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/03-280.webp"
+              ><img loading="lazy" src="media/03-280.webp" alt="" /><span
+                ><strong>Introduction to Generative AI Studio</strong
+                ><small>Simplilearn SkillUp · September 2025</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/02-388.webp"
+              ><img loading="lazy" src="media/02-388.webp" alt="" /><span
+                ><strong>Cyber Job Simulation</strong
+                ><small>Deloitte via Forage · October 2025</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/01-198142.webp"
+              ><img loading="lazy" src="media/01-198142.webp" alt="" /><span
+                ><strong>InnoVision IoT Project Exhibition</strong
+                ><small>Team Trinex participation · October 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/03-198868.webp"
+              ><img loading="lazy" src="media/03-198868.webp" alt="" /><span
+                ><strong>TenzorX National AI Hackathon</strong
+                ><small>Participation · 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/08-198863.webp"
+              ><img loading="lazy" src="media/08-198863.webp" alt="" /><span
+                ><strong>AWS Cloud Club MMIT</strong
+                ><small>Inauguration participation · April 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/06-198870.webp"
+              ><img loading="lazy" src="media/06-198870.webp" alt="" /><span
+                ><strong>Marathi Essay Writing Competition</strong
+                ><small>Department of AI & DS · February 2026</small></span
+              ></a
+            >
+          </article>
+          <article>
+            <a class="cred" href="media/04-264.webp"
+              ><img loading="lazy" src="media/04-264.webp" alt="" /><span
+                ><strong>BXE Model Exhibition</strong
+                ><small>Certificate of appreciation · 2024–25</small></span
+              ></a
+            >
+          </article>
+        </div>
+      </section>
+      <section id="contact">
+        <small>Contact</small>
+        <h2>Let’s work <em>together.</em></h2>
+        <p>
+          I’m open to internships and job opportunities in AI, data science and
+          software development.
+        </p>
+        <a class="email" href="mailto:bhumibhavsar1830@gmail.com"
+          >bhumibhavsar1830@gmail.com</a
+        >
+        <form id="message">
+          <label
+            >Your name<input
+              name="sender"
+              autocomplete="name"
+              required /></label
+          ><label
+            >Your email<input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required /></label
+          ><label
+            >Message<textarea name="body" rows="4" required></textarea></label
+          ><button type="submit">Open email draft ↗</button>
+          <p>Review and send the message in your email app.</p>
+        </form>
+        <div class="social">
+          <a href="https://linkedin.com/in/bhumi-bhavsar-005433379">LinkedIn</a
+          ><a href="https://github.com/bhumibhavsar1830-cloud/">GitHub</a>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Bhumi Bhavsar<a href="#home">Back to top</a></footer>
+  </body>
+</html>
